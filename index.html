@@ -1,1 +1,232 @@
-This Game is Created By Sarkar Games
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>FITYSave - Download Videos, Reels & MP3 Instantly</title>
+
+    <meta name="description"
+        content="Download videos, reels and MP3 instantly from popular platforms in HD quality with FITYSave." />
+
+    <meta name="keywords"
+        content="video downloader, mp3 downloader, instagram reel downloader, youtube downloader, tiktok downloader, facebook video downloader" />
+
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/theme.css">
+    <link rel="stylesheet" href="/assets/css/responsive.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container navbar">
+
+    <a href="/" class="logo">
+        <div class="logo-box">FS</div>
+        <span>FITYSave</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle">
+        ☰
+    </button>
+
+    <nav class="nav-menu" id="navMenu">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+    </nav>
+
+    <button id="themeToggle" class="theme-btn">
+        🌙
+    </button>
+
+</div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+
+            <div class="hero-content">
+
+                <h1>
+                    Download Videos, Reels & MP3 Instantly
+                </h1>
+
+                <p>
+                    Download videos from YouTube, Instagram, TikTok and Facebook in HD quality with a clean and fast experience.
+                </p>
+
+                <!-- DOWNLOAD BOX -->
+                <div class="download-box">
+
+                    <input
+                        type="text"
+                        id="videoUrl"
+                        placeholder="Paste video URL here..." />
+
+                    <button
+    id="fetchBtn"
+    type="button">
+    Download Now
+</button>
+
+                </div>
+
+                <div id="platformStatus" class="platform-status"></div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEO PREVIEW -->
+    <section class="preview-section">
+        <div class="container">
+
+            <div class="preview-card hidden" id="previewCard">
+
+                <img
+    id="thumbnail"
+    src=""
+    alt="thumbnail"
+/>
+
+                <div class="preview-info">
+
+                    <h3 id="videoTitle">
+                        Video Title
+                    </h3>
+
+                    <p id="platformName">
+                        Platform
+                    </p>
+
+                    <!-- QUALITY OPTIONS -->
+                    <div class="quality-options">
+
+                        <button class="quality-btn">
+                            MP4 360p
+                        </button>
+
+                        <button class="quality-btn">
+                            MP4 720p
+                        </button>
+
+                        <button class="quality-btn">
+                            MP4 1080p
+                        </button>
+
+                        <button class="quality-btn active">
+                            Max Quality
+                        </button>
+
+                        <button class="quality-btn mp3">
+                            MP3 Audio
+                        </button>
+
+                    </div>
+
+                   <button
+    class="download-main-btn"
+    type="button">
+    Start Download
+</button>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SUPPORTED -->
+    <section class="supported-platforms">
+
+        <div class="container">
+
+            <h2>Supported Platforms</h2>
+
+            <div class="platform-grid">
+
+                <div class="platform-card">
+                    YouTube
+                </div>
+
+                <div class="platform-card">
+                    Instagram
+                </div>
+
+                <div class="platform-card">
+                    TikTok
+                </div>
+
+                <div class="platform-card">
+                    Facebook
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+
+        <div class="container">
+
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <h3>How do I download videos?</h3>
+                <p>
+                    Paste your video link, choose quality and download instantly.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Can I convert videos to MP3?</h3>
+                <p>
+                    Yes, choose the MP3 option before downloading.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-links">
+                <a href="/privacy-policy.html">Privacy Policy</a>
+                <a href="/terms.html">Terms</a>
+                <a href="/contact.html">Contact</a>
+            </div>
+
+            <p>
+                © 2026 FITYSave. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="/assets/js/theme.js"></script>
+    <script src="/assets/js/api.js"></script>
+    <script src="/assets/js/detector.js"></script>
+    <script src="/assets/js/app.js"></script>
+
+</body>
+
+</html>
