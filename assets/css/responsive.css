@@ -1,0 +1,219 @@
+/* =========================
+   LARGE DEVICES
+========================= */
+
+@media (max-width: 1200px) {
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .preview-card img {
+        width: 320px;
+    }
+
+}
+
+/* =========================
+   TABLETS
+========================= */
+
+@media (max-width: 992px) {
+
+    .navbar {
+        height: auto;
+        padding: 20px 0;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-menu {
+        gap: 20px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 90px 0;
+    }
+
+    .hero h1 {
+        font-size: 2.6rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .download-box {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .download-box button {
+        width: 100%;
+    }
+
+    .preview-card {
+        flex-direction: column;
+    }
+
+    .preview-card img {
+        width: 100%;
+        height: 280px;
+    }
+
+    .platform-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .navbar {
+        justify-content: space-between;
+    }
+
+    .nav-menu {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        padding: 70px 0;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+        line-height: 1.3;
+    }
+
+    .hero p {
+        font-size: 0.95rem;
+        line-height: 1.7;
+    }
+
+    .download-box {
+        margin-top: 35px;
+        border-radius: 20px;
+    }
+
+    .download-box input {
+        font-size: 0.95rem;
+        padding: 15px;
+    }
+
+    .download-box button {
+        padding: 16px;
+        font-size: 0.95rem;
+    }
+
+    .preview-info {
+        padding: 24px;
+    }
+
+    .preview-info h3 {
+        font-size: 1.4rem;
+        line-height: 1.5;
+    }
+
+    .quality-options {
+        gap: 10px;
+    }
+
+    .quality-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .download-main-btn {
+        width: 100%;
+    }
+
+    .supported-platforms {
+        padding: 70px 0;
+    }
+
+    .supported-platforms h2,
+    .faq h2 {
+        font-size: 1.8rem;
+    }
+
+    .platform-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .platform-card {
+        padding: 28px;
+    }
+
+    .faq {
+        padding-bottom: 70px;
+    }
+
+    .faq-item {
+        padding: 24px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+    .logo span {
+        font-size: 1rem;
+    }
+
+    .logo-box {
+        width: 42px;
+        height: 42px;
+        border-radius: 12px;
+    }
+
+    .theme-btn {
+        width: 44px;
+        height: 44px;
+    }
+
+    .hero h1 {
+        font-size: 1.85rem;
+    }
+
+    .hero p {
+        font-size: 0.9rem;
+    }
+
+    .preview-card {
+        border-radius: 22px;
+    }
+
+    .preview-card img {
+        height: 230px;
+    }
+
+    .preview-info {
+        padding: 20px;
+    }
+
+    .preview-info h3 {
+        font-size: 1.2rem;
+    }
+
+}
